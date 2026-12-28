@@ -5,6 +5,8 @@
 
 ---
 
+⚠ All code made by Claude Sonnet 5.5/5.6. Creator only provided info. / 全部代码由 Claude Sonnet 5.5/5.6编写，制作者仅提供信息。 / 全コードClaude Sonnet 5.5/5.6制作。制作者は情報提供のみ。
+
 ## 🌐 Languages / 语言 / 言語
 
 - English
