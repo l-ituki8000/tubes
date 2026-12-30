@@ -1,6 +1,8 @@
 # Tubes Patch
 
-![image](https://raw.githubusercontent.com/l-ituki8000/tubes/refs/heads/main/README/images.png)
+<p align="center">
+  <img src="https://https://raw.githubusercontent.com/l-ituki8000/tubes/refs/heads/main/README/images.png" width="300" alt="Tubes">
+</p>
 
 > **YTLite 5.2b4 + YouMod 2.0.0 + Liquid Glass**  
 > Integrated patch for YouTube iOS with ad blocking, download support, and Liquid Glass UI.
